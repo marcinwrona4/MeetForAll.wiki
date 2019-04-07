@@ -1,1 +1,1 @@
-todo
+Jak przekazywać zmiany do review
